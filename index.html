@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberAR | Videojuegos en Realidad Aumentada</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">CYBER<span>AR</span></div>
+    <nav>
+      <a href="#juegos">Catálogo RA</a>
+      <a href="#visor">Simulador 3D</a>
+      <button id="btn-modo" class="btn-neon">Modo Neón</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>El Futuro de los <span>Videojuegos RA</span></h1>
+      <p>Explora mundos inmersivos que cobran vida en tu entorno real con tecnología WebAR.</p>
+      <a href="#juegos" class="btn-primary">Explorar Juegos</a>
+    </div>
+  </section>
+
+  <section id="juegos" class="catalogo">
+    <h2>Juegos Destacados en Realidad Aumentada</h2>
+    <div class="grid-cards">
+      <div class="card tilt-card">
+        <div class="badge">WebAR 3.0</div>
+        <h3>Neon Mecha Arena</h3>
+        <p>Combate con robots gigantes proyectados directamente sobre la mesa de tu sala.</p>
+        <button class="btn-jugar" data-juego="Neon Mecha Arena">Proyectar en RA</button>
+      </div>
+
+      <div class="card tilt-card">
+        <div class="badge">Multijugador</div>
+        <h3>Cyber Drift City</h3>
+        <p>Convierte tu habitación en una pista de carreras futurista a escala real.</p>
+        <button class="btn-jugar" data-juego="Cyber Drift City">Proyectar en RA</button>
+      </div>
+
+      <div class="card tilt-card">
+        <div class="badge">Aventura</div>
+        <h3>Chrono Guardians</h3>
+        <p>Defiende portales dimensionales que aparecen en las paredes de tu casa.</p>
+        <button class="btn-jugar" data-juego="Chrono Guardians">Proyectar en RA</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="visor" class="visor-ar">
+    <h2>Simulador de Proyección RA</h2>
+    <div class="pantalla-ar" id="pantalla-ar">
+      <div class="escaner"></div>
+      <p id="estado-ar">Selecciona un videojuego arriba para iniciar el escaneo espacial...</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Proyecto Web - Diseño y Programación Web | Desplegado con GitHub Pages</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
